@@ -1,0 +1,352 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>Simulador de Ensamblador de PC</title>
+
+    <style>
+
+        body
+        {
+            margin: 0;
+            background-color: #1b1b1b;
+            font-family: Arial;
+            color: white;
+        }
+
+        header
+        {
+            background-color: #111;
+            text-align: center;
+            padding: 25px;
+            border-bottom: 4px solid red;
+        }
+
+        h1
+        {
+            color: red;
+            font-size: 40px;
+        }
+
+        .subtitulo
+        {
+            color: lightgray;
+            font-size: 20px;
+        }
+
+        .menu
+        {
+            background-color: #2b2b2b;
+            padding: 15px;
+            text-align: center;
+            position: sticky;
+            top: 0;
+        }
+
+        .menu a
+        {
+            color: white;
+            text-decoration: none;
+            margin: 15px;
+            font-size: 18px;
+        }
+
+        .menu a:hover
+        {
+            color: red;
+        }
+
+        .contenedor
+        {
+            width: 90%;
+            margin: auto;
+            padding: 20px;
+        }
+
+        .caja
+        {
+            background-color: #2b2b2b;
+            border-radius: 15px;
+            padding: 20px;
+            margin-bottom: 30px;
+        }
+
+        h2
+        {
+            color: red;
+            text-align: center;
+            font-size: 30px;
+        }
+
+        .texto
+        {
+            text-align: justify;
+            line-height: 30px;
+            font-size: 18px;
+        }
+
+        .principal
+        {
+            width: 100%;
+            max-width: 900px;
+            display: block;
+            margin: auto;
+            border-radius: 15px;
+        }
+
+        .partes
+        {
+            display: flex;
+            flex-wrap: wrap;
+            justify-content: center;
+            gap: 20px;
+        }
+
+        .tarjeta
+        {
+            background-color: #3a3a3a;
+            width: 230px;
+            border-radius: 15px;
+            text-align: center;
+            padding: 15px;
+        }
+
+        .tarjeta img
+        {
+            width: 100%;
+            height: 150px;
+            border-radius: 10px;
+        }
+
+        button
+        {
+            background-color: red;
+            color: white;
+            border: none;
+            padding: 10px;
+            border-radius: 10px;
+            cursor: pointer;
+            font-size: 16px;
+        }
+
+        button:hover
+        {
+            background-color: darkred;
+        }
+
+        #mensaje
+        {
+            text-align: center;
+            font-size: 20px;
+            margin-top: 20px;
+            color: lightgreen;
+            display: none;
+        }
+
+        footer
+        {
+            background-color: #111;
+            text-align: center;
+            padding: 20px;
+            margin-top: 30px;
+            border-top: 4px solid red;
+        }
+
+    </style>
+
+</head>
+<body>
+
+    <header id="inicio">
+
+        <h1>SIMULADOR DE ENSAMBLADOR DE PC</h1>
+
+        <p class="subtitulo">
+            Aprende sobre las partes de una computadora
+        </p>
+
+    </header>
+
+
+    <div class="menu">
+
+        <a href="#inicio">Inicio</a>
+        <a href="#partes">Partes</a>
+        <a href="#simulador">Simulador</a>
+        <a href="#informacion">Información</a>
+
+    </div>
+
+
+    <div class="contenedor">
+
+        <div class="caja" id="simulador">
+
+            <h2>Simulador de Ensamblador</h2>
+
+            <img src="imagenes/simulador.jpg" class="principal">
+
+            <p class="texto">
+                El simulador de ensamblador de PC permite
+                conocer cómo se arma una computadora,
+                identificando cada una de sus piezas
+                principales y comprendiendo su función
+                dentro del sistema.
+            </p>
+
+        </div>
+
+
+        <div class="caja" id="partes">
+
+            <h2>Partes de la Computadora</h2>
+
+            <div class="partes">
+                                <div class="tarjeta">
+
+                    <img src="imagenes/procesador.jpg">
+
+                    <h3>Procesador</h3>
+
+                    <p>
+                        Es el cerebro de la computadora y
+                        ejecuta instrucciones.
+                    </p>
+
+                </div>
+
+
+                <div class="tarjeta">
+
+                    <img src="imagenes/ram.jpg">
+
+                    <h3>Memoria RAM</h3>
+
+                    <p>
+                        Ayuda al sistema a trabajar de
+                        manera más rápida.
+                    </p>
+
+                </div>
+
+
+                <div class="tarjeta">
+
+                    <img src="imagenes/tarjeta.jpg">
+
+                    <h3>Tarjeta Madre</h3>
+
+                    <p>
+                        Conecta todos los componentes
+                        del equipo.
+                    </p>
+
+                </div>
+
+
+                <div class="tarjeta">
+
+                    <img src="imagenes/disco.jpg">
+
+                    <h3>Disco Duro</h3>
+
+                    <p>
+                        Guarda archivos, programas y
+                        documentos.
+                    </p>
+
+                </div>
+
+
+                <div class="tarjeta">
+
+                    <img src="imagenes/fuente.jpg">
+
+                    <h3>Fuente de Poder</h3>
+
+                    <p>
+                        Suministra energía a todos los
+                        componentes.
+                    </p>
+
+                </div>
+
+
+                <div class="tarjeta">
+
+                    <img src="imagenes/grafica.jpg">
+
+                    <h3>Tarjeta Gráfica</h3>
+
+                    <p>
+                        Mejora el rendimiento visual y
+                        los gráficos.
+                    </p>
+
+                </div>
+
+            </div>
+
+        </div>
+
+
+        <div class="caja" id="informacion">
+
+            <h2>Información del Proyecto</h2>
+
+            <p class="texto">
+                Este proyecto web fue desarrollado para
+                representar un simulador de ensamblador
+                de computadoras. Su objetivo es ayudar
+                a comprender las piezas principales de
+                una PC y aprender su función dentro del
+                sistema de forma visual.
+            </p>
+
+
+            <div style="text-align:center;">
+
+                <button id="botonMensaje">
+                    Mostrar mensaje
+                </button>
+
+            </div>
+
+
+            <p id="mensaje">
+                Bienvenido al simulador de ensamblador de PC
+            </p>
+
+        </div>
+            </div>
+
+
+    <footer>
+
+        <h3>Parcial Simulador de Ensamblador de PC</h3>
+
+        <p>
+            Creador: Oliver Baires
+        </p>
+    </footer>
+
+
+    <script>
+
+        const boton = document.getElementById("botonMensaje")
+
+        const mensaje = document.getElementById("mensaje")
+
+
+        boton.addEventListener("click", () =>
+        {
+            mensaje.style.display = "block"
+        })
+
+    </script>
+
+</body>
+</html>
